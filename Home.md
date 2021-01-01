@@ -1,0 +1,2 @@
+Welcome to the sshbrute wiki!
+My second project but please do not hesitate to criticize tell me things you want to see and keep in mind I am new to python but I do know javascript, html, bash scripting, java, and c++. I will be doing only python for now untill I get familiar with it, then I will do cross programming with multiple languages and maybe add GUI into the play with java or python. 
